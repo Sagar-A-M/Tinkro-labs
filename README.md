@@ -1,5 +1,9 @@
 This is a React.Js project .
 
+## Technology Used
+
+React.js, JavaScript, HTML, CSS
+
 ## Getting Started
 
 First, run the development server:
